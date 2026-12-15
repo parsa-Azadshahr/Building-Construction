@@ -1,0 +1,12 @@
+{
+  "name": "حسابداری و مدیریت ساخت‌وساز زعفرانیه",
+  "short_name": "حسابداری زعفرانیه",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061a38",
+  "theme_color": "#061a38",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
