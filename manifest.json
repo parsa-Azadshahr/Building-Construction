@@ -1,0 +1,17 @@
+{
+  "name": "مدیریت ساخت‌وساز زعفرانیه",
+  "short_name": "زعفرانیه",
+  "description": "مدیریت پروژه‌ها، هزینه‌ها، درآمدها، استادکاران، فروشندگان و انبار",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#edf2f8",
+  "theme_color": "#061a38",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
